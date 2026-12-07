@@ -1,0 +1,20 @@
+{
+  "python": "3.12.3",
+  "packages": {
+    "torch": "2.12.0",
+    "torchvision": "0.27.0",
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2",
+    "Pillow": "10.2.0"
+  },
+  "torch_runtime": "2.12.0+cu130",
+  "device": "cpu",
+  "precision": "float32",
+  "threads": 1,
+  "training_seed": 29,
+  "split_seed": 11,
+  "epochs": 8,
+  "batch_size": 64,
+  "optimizer": "Adam",
+  "learning_rate": 0.001
+}

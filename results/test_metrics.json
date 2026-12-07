@@ -1,0 +1,9 @@
+{
+  "config": "C",
+  "epoch": 6,
+  "test_size": 10000,
+  "test_loss": 0.4210932186126709,
+  "test_accuracy": 0.8564,
+  "device": "cpu",
+  "precision": "float32"
+}

@@ -1,0 +1,9 @@
+{
+  "config": "C",
+  "parameters": 105914,
+  "epoch": 6,
+  "val_loss": 0.41043898463249207,
+  "val_accuracy": 0.857,
+  "checkpoint": "models/final_model.pt",
+  "seed": 29
+}

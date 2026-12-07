@@ -1,0 +1,9 @@
+stage,configs,expected,observed
+MaxPool 1,B–F,"[4, 16, 14, 14]","[4, 16, 14, 14]"
+MaxPool 2,B–F,"[4, 32, 7, 7]","[4, 32, 7, 7]"
+Block input,E/F,"[4, 32, 7, 7]","[4, 32, 7, 7]"
+Branch output,E/F,"[4, 32, 7, 7]","[4, 32, 7, 7]"
+Block output,E/F,"[4, 32, 7, 7]","[4, 32, 7, 7]"
+Global average pooling,E/F,"[4, 32, 1, 1]","[4, 32, 1, 1]"
+Basic classifier input,B–D,"[4, 1568]","[4, 1568]"
+Deep classifier input,E/F,"[4, 32]","[4, 32]"

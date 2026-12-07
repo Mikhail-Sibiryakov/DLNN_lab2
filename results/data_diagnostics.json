@@ -1,0 +1,40 @@
+{
+  "train_size": 5000,
+  "validation_size": 1000,
+  "unused_official_train": 54000,
+  "train_class_counts": [
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500
+  ],
+  "validation_class_counts": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "split_seed": 11,
+  "checks": {
+    "official_train_size": true,
+    "train_size": true,
+    "validation_size": true,
+    "train_unique": true,
+    "validation_unique": true,
+    "disjoint": true,
+    "train_balanced": true,
+    "validation_balanced": true
+  }
+}

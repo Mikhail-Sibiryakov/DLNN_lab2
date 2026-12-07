@@ -1,0 +1,249 @@
+{
+  "models": [
+    {
+      "config": "A",
+      "logits_shape": [
+        4,
+        10
+      ],
+      "loss": 2.198929786682129,
+      "parameters": 109386,
+      "convolutions": 0,
+      "checks": {
+        "logits_shape": true,
+        "scalar_finite_loss": true,
+        "all_gradients_present_finite": true
+      }
+    },
+    {
+      "config": "B",
+      "logits_shape": [
+        4,
+        10
+      ],
+      "loss": 2.2820963859558105,
+      "parameters": 105818,
+      "convolutions": 2,
+      "checks": {
+        "logits_shape": true,
+        "scalar_finite_loss": true,
+        "all_gradients_present_finite": true
+      }
+    },
+    {
+      "config": "C",
+      "logits_shape": [
+        4,
+        10
+      ],
+      "loss": 2.2341530323028564,
+      "parameters": 105914,
+      "convolutions": 2,
+      "checks": {
+        "logits_shape": true,
+        "scalar_finite_loss": true,
+        "all_gradients_present_finite": true
+      }
+    },
+    {
+      "config": "E",
+      "logits_shape": [
+        4,
+        10
+      ],
+      "loss": 2.4615354537963867,
+      "parameters": 116538,
+      "convolutions": 14,
+      "checks": {
+        "logits_shape": true,
+        "scalar_finite_loss": true,
+        "all_gradients_present_finite": true
+      }
+    },
+    {
+      "config": "F",
+      "logits_shape": [
+        4,
+        10
+      ],
+      "loss": 3.679661750793457,
+      "parameters": 116538,
+      "convolutions": 14,
+      "checks": {
+        "logits_shape": true,
+        "scalar_finite_loss": true,
+        "all_gradients_present_finite": true
+      }
+    }
+  ],
+  "initialization": {
+    "common_initial_layers_BCD": true,
+    "full_initial_state_CD": true,
+    "full_initial_state_EF": true
+  },
+  "blocks": [
+    {
+      "config": "E",
+      "shape": [
+        1,
+        32,
+        7,
+        7
+      ],
+      "branch_value": -0.5,
+      "first_channel": [
+        0.0
+      ],
+      "remaining_channels": [
+        0.0
+      ],
+      "reference_max_error": 0.0,
+      "expected_max_error": 0.0
+    },
+    {
+      "config": "F",
+      "shape": [
+        1,
+        32,
+        7,
+        7
+      ],
+      "branch_value": -0.5,
+      "first_channel": [
+        0.5
+      ],
+      "remaining_channels": [
+        0.0
+      ],
+      "reference_max_error": 0.0,
+      "expected_max_error": 0.0
+    }
+  ],
+  "shapes": [
+    {
+      "stage": "MaxPool 1",
+      "configs": "B–F",
+      "expected": [
+        4,
+        16,
+        14,
+        14
+      ],
+      "observed": [
+        4,
+        16,
+        14,
+        14
+      ]
+    },
+    {
+      "stage": "MaxPool 2",
+      "configs": "B–F",
+      "expected": [
+        4,
+        32,
+        7,
+        7
+      ],
+      "observed": [
+        4,
+        32,
+        7,
+        7
+      ]
+    },
+    {
+      "stage": "Block input",
+      "configs": "E/F",
+      "expected": [
+        4,
+        32,
+        7,
+        7
+      ],
+      "observed": [
+        4,
+        32,
+        7,
+        7
+      ]
+    },
+    {
+      "stage": "Branch output",
+      "configs": "E/F",
+      "expected": [
+        4,
+        32,
+        7,
+        7
+      ],
+      "observed": [
+        4,
+        32,
+        7,
+        7
+      ]
+    },
+    {
+      "stage": "Block output",
+      "configs": "E/F",
+      "expected": [
+        4,
+        32,
+        7,
+        7
+      ],
+      "observed": [
+        4,
+        32,
+        7,
+        7
+      ]
+    },
+    {
+      "stage": "Global average pooling",
+      "configs": "E/F",
+      "expected": [
+        4,
+        32,
+        1,
+        1
+      ],
+      "observed": [
+        4,
+        32,
+        1,
+        1
+      ]
+    },
+    {
+      "stage": "Basic classifier input",
+      "configs": "B–D",
+      "expected": [
+        4,
+        1568
+      ],
+      "observed": [
+        4,
+        1568
+      ]
+    },
+    {
+      "stage": "Deep classifier input",
+      "configs": "E/F",
+      "expected": [
+        4,
+        32
+      ],
+      "observed": [
+        4,
+        32
+      ]
+    }
+  ],
+  "input_dtype": "torch.float32",
+  "input_range": [
+    0.0,
+    1.0
+  ]
+}
